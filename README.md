@@ -1,4 +1,4 @@
-# Hi, I'm Ahmed Habbani 👋
+# Hi, I'm Ahmed HABBANI 👋
 
 ### AI & Data Science Engineering Student
 
